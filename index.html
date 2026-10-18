@@ -76,7 +76,7 @@
     border-radius: 50%;
     position: fixed;
     pointer-events: none;
-    z-index: 9999;
+    z-index: 10001;
     transform: translate(-50%, -50%);
     transition: transform 0.08s ease, width 0.2s ease, height 0.2s ease, background 0.2s ease;
   }
@@ -86,7 +86,7 @@
     border-radius: 50%;
     position: fixed;
     pointer-events: none;
-    z-index: 9998;
+    z-index: 10001;
     transform: translate(-50%, -50%);
     transition: transform 0.18s ease, width 0.2s ease, height 0.2s ease;
   }
@@ -1284,5 +1284,11 @@ document.querySelectorAll('.project-card').forEach(card => {
   });
 });
 </script>
+
+<!-- Kia — AI guide (widget served from Vercel; backend at /api/kia) -->
+<script src="https://kia-agent-eight.vercel.app/kia-widget.js"
+        data-endpoint="https://kia-agent-eight.vercel.app/api/kia"
+        defer></script>
+
 </body>
 </html>
